@@ -1,6 +1,6 @@
 Welcome to the nicebug.github.com wiki!
 # Vim #
----------------------
 * [VI快捷键拾遗](https://github.com/nicebug/nicebug.github.com/wiki/VI%E5%BF%AB%E6%8D%B7%E9%94%AE%E6%8B%BE%E9%81%97)
+
 # Shell #
 * [用shell构造CGI脚本](https://github.com/nicebug/nicebug.github.com/wiki/%E7%94%A8shell%E6%9E%84%E9%80%A0CGI%E8%84%9A%E6%9C%AC)
