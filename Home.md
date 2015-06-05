@@ -4,3 +4,6 @@ Welcome to the nicebug.github.com wiki!
 
 # Shell #
 * [用shell构造CGI脚本](https://github.com/nicebug/nicebug.github.com/wiki/%E7%94%A8shell%E6%9E%84%E9%80%A0CGI%E8%84%9A%E6%9C%AC)
+
+# Python #
+* [virtualenv]()
