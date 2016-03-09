@@ -27,4 +27,7 @@ Roslyn将C#源码解析为SyntaxTree，分为3部分：Syntax Nodes，Syntax Tok
 ```
 在`Syntax Visualizer`中可以显示Syntax Tree的节点信息
 
+![Syntax Tree](https://cloud.githubusercontent.com/assets/1947907/13624950/b2bf664e-e5ed-11e5-9cb8-ee344caa3f98.png)
+整个TestFindReference类对应ClassDeclaration，test method对应MethodDeclaration，ClassDeclaration上查看Syntax Graph，得到SyntaxTree的具体节点信息。
+![Syntax Graph](https://cloud.githubusercontent.com/assets/1947907/13625588/39ad25e6-e5f4-11e5-92a0-a15d57970b55.png)
 
